@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex Energy</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="widget">
+      <header class="topbar">
+        <div class="title-row">
+          <span class="title">CodexEnergy</span>
+        </div>
+        <button id="close" class="close" type="button" aria-label="Close">x</button>
+      </header>
+
+      <section class="bars">
+        <article class="meter meter-primary">
+          <div class="track">
+            <div id="primaryFill" class="fill"></div>
+            <span id="primaryPct" class="percent">--</span>
+          </div>
+          <span class="label">5h</span>
+          <span id="primaryReset" class="reset">--:--</span>
+        </article>
+
+        <article class="meter meter-week">
+          <div class="track">
+            <div id="weekFill" class="fill"></div>
+            <span id="weekPct" class="percent">--</span>
+          </div>
+          <span class="label">Week</span>
+          <span id="weekReset" class="reset">--:--</span>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <button id="refresh" class="refresh" type="button" aria-label="Refresh quota">&#x21bb;</button>
+        <div class="status">
+          <span id="statusText">Ready</span>
+          <span id="updatedText">--:--</span>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
