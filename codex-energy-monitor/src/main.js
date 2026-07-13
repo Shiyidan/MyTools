@@ -2,7 +2,7 @@ const { app, BrowserWindow, ipcMain, screen } = require('electron');
 const fs = require('fs');
 const path = require('path');
 
-const WINDOW_SIZE = { width: 75, height: 110 };
+const WINDOW_SIZE = { width: 33, height: 110 };
 const CONFIG_NAME = 'window-state.json';
 const isDev = !app.isPackaged || process.argv.includes('--dev');
 

@@ -4,7 +4,7 @@
 
 html,
 body {
-  width: 75px;
+  width: 33px;
   height: 110px;
   margin: 0;
   overflow: hidden;
@@ -14,12 +14,12 @@ body {
 }
 
 .widget {
-  width: 75px;
+  width: 33px;
   height: 110px;
   position: relative;
   overflow: hidden;
   border: 1px solid rgba(190, 216, 202, 0.92);
-  border-radius: 14px;
+  border-radius: 5px;
   background: rgba(248, 252, 249, 0.98);
   color: #24352c;
   -webkit-app-region: drag;
@@ -28,15 +28,16 @@ body {
 .topbar {
   height: 23px;
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
 }
 
 .title-row {
-  position: absolute;
-  left: 7px;
-  top: 7px;
+  position: static;
   display: flex;
   align-items: baseline;
-  gap: 5px;
   line-height: 1;
 }
 
@@ -54,9 +55,7 @@ button {
 }
 
 .close {
-  position: absolute;
-  right: 5px;
-  top: 7px;
+  position: static;
   width: 12px;
   height: 12px;
   color: #a85b57;
@@ -86,17 +85,12 @@ button {
   position: relative;
   overflow: hidden;
   border: 1px solid;
-  border-radius: 6px;
+  border-radius: 5px;
 }
 
 .meter-primary .track {
   border-color: #a6efc3;
   background: #eaf2ee;
-}
-
-.meter-week .track {
-  border-color: #e5dac1;
-  background: #f3efe4;
 }
 
 .fill {
@@ -113,10 +107,6 @@ button {
   background: #64c99a;
 }
 
-.meter-week .fill {
-  background: #f2c45a;
-}
-
 .percent {
   position: absolute;
   inset: 0;
@@ -131,44 +121,33 @@ button {
   color: #21362d;
 }
 
-.meter-week .percent {
-  color: #3b3322;
-}
-
-.label {
-  margin-top: 1px;
-  font-size: 7px;
-  font-weight: 700;
-  line-height: 1;
-}
-
 .reset {
-  margin-top: 1px;
+  margin-top: 2px;
   font-size: 6.5px;
-  color: #050b13;
+  color: #000000;
+  font-weight: 700;
   line-height: 1;
 }
 
 .footer {
   position: absolute;
-  left: 10px;
-  right: 7px;
+  left: 0;
+  right: 0;
   bottom: 3px;
-  display: flex;
-  align-items: center;
-  gap: 4px;
+  display: grid;
+  justify-items: center;
+  gap: 1px;
 }
 
 .refresh {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 15px;
+  width: 13px;
+  height: 13px;
   border: 1px solid #cfe3d8;
   border-radius: 999px;
   background: #fff;
   color: #0c1712;
-  font-size: 10px;
-  line-height: 13px;
+  font-size: 8px;
+  line-height: 11px;
   cursor: pointer;
 }
 
@@ -182,12 +161,14 @@ button {
   gap: 1px;
   color: #0d110f;
   line-height: 1;
+  text-align: center;
 }
 
 #statusText {
-  font-size: 6.4px;
+  font-size: 6px;
+  font-weight: 700;
 }
 
 #updatedText {
-  font-size: 20px;
+  display: none;
 }
